@@ -1,0 +1,66 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+    background-color: #fff;
+}
+
+/* HEADER */
+header {
+    background-color: #facc15;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeDown 1s ease-out;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #0645AD;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 70px 20px;
+    text-align: center;
+    animation: fadeUp 1.2s ease-out;
+}
+
+.about-section h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+    0% { opacity: 0; transform: translateY(-25px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(35px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
